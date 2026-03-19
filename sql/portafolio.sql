@@ -1,6 +1,6 @@
 -- Crear base de datos
-CREATE DATABASE IF NOT EXISTS portafolio_bd;
-USE portafolio_bd;
+CREATE DATABASE IF NOT EXISTS portafolio;
+USE portafolio;
 
 -- Crear tabla de contactos
 CREATE TABLE IF NOT EXISTS contactos (
